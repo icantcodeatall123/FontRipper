@@ -1,0 +1,75 @@
+name: Release
+
+# A version tag publishes a release. A manual run only builds the installer, to try it before tagging.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Check that the tag matches the app version
+        if: github.ref_type == 'tag'
+        run: |
+          version=$(cargo metadata --no-deps --format-version 1 | jq -r '.packages[] | select(.name == "fontripper").version')
+          if [ "$GITHUB_REF_NAME" != "v$version" ]; then
+            echo "::error::The tag is $GITHUB_REF_NAME, but frontend/src-tauri/Cargo.toml has version $version."
+            exit 1
+          fi
+
+      - name: Update Rust
+        run: rustup update stable && rustup default stable
+      - name: Install interface packages
+        run: npm ci
+        working-directory: frontend
+      - name: Test the interface
+        run: npm test
+        working-directory: frontend
+      # The Rust app embeds the built interface, so its tests need it too.
+      - name: Build the interface
+        run: npm run build
+        working-directory: frontend
+      - name: Test the Rust code
+        run: cargo test --workspace --release --locked
+      - name: Build the installer
+        run: npm run tauri build -- -- --locked
+        working-directory: frontend
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: installer
+          path: target/release/bundle/nsis/*-setup.exe
+          if-no-files-found: error
+
+  publish:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: installer
+      - name: Publish the release
+        run: gh release create "$GITHUB_REF_NAME" ./*-setup.exe --verify-tag --generate-notes --title "FontRipper ${GITHUB_REF_NAME#v}"

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- The R of Roboto Slab (Apache License 2.0), cut and shifted along a tear. -->
+  <defs>
+    <path id="r" d="M207.1 842V749.1L275.5 734.6V290.3L207.1 275.8V182H531.5Q609.8 182 667.4 206.9Q724.9 231.8 756.2 277.8Q787.4 323.8 787.4 386.7Q787.4 444.7 755.9 494.6Q724.5 544.4 669.6 574.5Q614.8 604.6 544.6 604.2L434.5 602.8V734.6L502.9 749.1V842ZM624.8 842 536 584.7 674.2 537.6 754.3 733.7 816.9 749.6V842ZM434.5 481H533.3Q579.5 481 604.4 459.5Q629.3 437.9 629.3 397.2Q629.3 355 604 329.4Q578.6 303.9 531.5 303.9H434.5Z"/>
+    <clipPath id="top"><path d="M0 0H1024V400L0 580Z"/></clipPath>
+    <clipPath id="bottom"><path d="M0 1024H1024V400L0 580Z"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" rx="96" fill="#fff"/>
+  <path d="M0 842H1024" stroke="#8fd6f2" stroke-width="28"/>
+  <g clip-path="url(#top)" transform="translate(44 -34)"><use href="#r"/></g>
+  <g clip-path="url(#bottom)" transform="translate(-24 0)"><use href="#r"/></g>
+</svg>

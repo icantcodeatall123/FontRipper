@@ -1,0 +1,31 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "FontRipper",
+  "identifier": "com.fontripper.desktop",
+  "build": {
+    "beforeDevCommand": "npm run licenses && npm run dev",
+    "devUrl": "http://localhost:5710",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{ "title": "FontRipper", "width": 1440, "height": 900, "minWidth": 480, "minHeight": 480 }],
+    "security": {
+      "csp": {
+        "default-src": "'self'",
+        "connect-src": "ipc: http://ipc.localhost",
+        "font-src": "'self' data:",
+        "img-src": "'self' blob: data:"
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "FontRipper",
+    "shortDescription": "Creates custom fonts by modifying approved base fonts",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/icon.ico"],
+    "resources": { "gen/third-party-licenses.txt": "Third-party licenses.txt" },
+    "windows": { "nsis": { "installerIcon": "icons/icon.ico" } }
+  }
+}

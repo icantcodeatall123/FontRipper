@@ -1,0 +1,506 @@
+[
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-flex\",\n    \"sha256\": \"9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"GRAD\": 0.0,\n        \"XOPQ\": 96.0,\n        \"XTRA\": 468.0,\n        \"YOPQ\": 79.0,\n        \"YTAS\": 750.0,\n        \"YTDE\": -203.0,\n        \"YTFI\": 738.0,\n        \"YTLC\": 514.0,\n        \"YTUC\": 712.0,\n        \"opsz\": 14.0,\n        \"slnt\": 0.0,\n        \"wdth\": 100.0,\n        \"wght\": 400.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Flex\nSource: https://github.com/googlefonts/Roboto-Flex\nSHA-256: 9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2017 The Roboto Flex Project Authors (https://github.com/TypeNetwork/Roboto-Flex)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: GRAD=0, XOPQ=96, XTRA=468, YOPQ=79, YTAS=750, YTDE=-203, YTFI=738, YTLC=514, YTUC=712, opsz=14, slnt=0, wdth=100, wght=400\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Roboto Flex to Quillmark Regular, version 1.250.\n",
+  "header": "400 5 192 NONE 1145 2461 600 2 0 0 0 81920",
+  "names": "f619134166ccf7d45feafdb8ddd526708d3899b842661d31b6b461ffee59822d",
+  "shaped": "5e076afc79de5750181e7cf15d0b39ee08d78e0e1e39e9a625c30d55837f0a04"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-flex\",\n    \"sha256\": \"9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"GRAD\": 50.0,\n        \"XOPQ\": 122.33333333333333,\n        \"XTRA\": 513.0,\n        \"YOPQ\": 97.66666666666666,\n        \"YTAS\": 784.6666666666666,\n        \"YTDE\": -168.0,\n        \"YTFI\": 754.6666666666666,\n        \"YTLC\": 532.6666666666666,\n        \"YTUC\": 728.0,\n        \"opsz\": 57.33333333333333,\n        \"slnt\": -10.0,\n        \"wdth\": 117.0,\n        \"wght\": 600.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Flex\nSource: https://github.com/googlefonts/Roboto-Flex\nSHA-256: 9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2017 The Roboto Flex Project Authors (https://github.com/TypeNetwork/Roboto-Flex)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: GRAD=50, XOPQ=122.333, XTRA=513, YOPQ=97.6667, YTAS=784.667, YTDE=-168, YTFI=754.667, YTLC=532.667, YTUC=728, opsz=57.3333, slnt=-10, wdth=117, wght=600\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Raised usWinAscent from 2461 to 2610 so tall glyphs are not clipped on Windows.\n5. Renamed from Roboto Flex to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "600 6 129 NONE 1342 2610 600 2 0 0 2 81920",
+  "names": "9ce502472b4fff27b8997a55958de52e66354d9810b836a7957ca97c7f2b9567",
+  "shaped": "37e5b117348e4cb2c10625f3d201cd22731ea7a40a1a86f1e9488aec88ee430d"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-flex\",\n    \"sha256\": \"9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"GRAD\": 100.0,\n        \"XOPQ\": 148.66666666666666,\n        \"XTRA\": 558.0,\n        \"YOPQ\": 116.33333333333333,\n        \"YTAS\": 819.3333333333334,\n        \"YTDE\": -133.0,\n        \"YTFI\": 771.3333333333334,\n        \"YTLC\": 551.3333333333334,\n        \"YTUC\": 744.0,\n        \"opsz\": 100.66666666666666,\n        \"slnt\": -10.0,\n        \"wdth\": 134.0,\n        \"wght\": 800.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Flex\nSource: https://github.com/googlefonts/Roboto-Flex\nSHA-256: 9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2017 The Roboto Flex Project Authors (https://github.com/TypeNetwork/Roboto-Flex)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: GRAD=100, XOPQ=148.667, XTRA=558, YOPQ=116.333, YTAS=819.333, YTDE=-133, YTFI=771.333, YTLC=551.333, YTUC=744, opsz=100.667, slnt=-10, wdth=134, wght=800\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Raised usWinAscent from 2461 to 2820 so tall glyphs are not clipped on Windows.\n5. Raised usWinDescent from 600 to 637 so tall glyphs are not clipped on Windows.\n6. Renamed from Roboto Flex to Quillmark bold italic, version 1.250.\n",
+  "header": "800 7 161 NONE 1703 2820 637 2 0 0 3 81920",
+  "names": "62fad4ac5b19ad88883576edf18aad1c11e629d1f07c5ea04a1b53ad48a85a05",
+  "shaped": "19d6813068a939ce78ff3c390253b8597d3e9ceec21b9a24cc5a56da31868863"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"open-sans\",\n    \"sha256\": \"36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wdth\": 100.0,\n        \"wght\": 400.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Open Sans\nSource: https://github.com/googlefonts/opensans\nSHA-256: 36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wdth=100, wght=400\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Open Sans to Quillmark Regular, version 1.250.\n",
+  "header": "400 5 448 NONE 1169 2302 651 0 0 0 0 81920",
+  "names": "f2510defa683ec61320aa242543cbe757eeebd0db0e2a322806ad9aa41932ee9",
+  "shaped": "9033f3c789394eba821a0cf8f7ede40c2519739cf4500a3400ca2b9968aff1ce"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"open-sans\",\n    \"sha256\": \"36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wdth\": 100.0,\n        \"wght\": 533.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Open Sans\nSource: https://github.com/googlefonts/opensans\nSHA-256: 36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wdth=100, wght=533.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Open Sans to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "533 5 385 NONE 1260 2302 651 0 0 0 2 81920",
+  "names": "ee3a7f31ea14e2724a2a28301f4100dd0284bbd5810e25de1f9e7e5b1a30664b",
+  "shaped": "58b6d0be35f7731ef9ab662e6b12733bf5f1eb6f7a0a72b719ebd7d94f67411b"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"open-sans\",\n    \"sha256\": \"36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wdth\": 100.0,\n        \"wght\": 666.6666666666666\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Open Sans\nSource: https://github.com/googlefonts/opensans\nSHA-256: 36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wdth=100, wght=666.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Open Sans to Quillmark bold italic, version 1.250.\n",
+  "header": "667 5 417 NONE 1305 2302 651 0 0 0 3 81920",
+  "names": "93732977cf6319f34c5e4a1f5cc87fa84956216fbea2fc5db42c1a790d4d5568",
+  "shaped": "82426709515b166738592aa69311da653e6ef60f54e5bda25d9b55a74314ae87"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"inter\",\n    \"sha256\": \"29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"opsz\": 14.0,\n        \"wght\": 400.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Inter\nSource: https://github.com/googlefonts/inter\nSHA-256: 29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: opsz=14, wght=400\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Inter to Quillmark Regular, version 1.250.\n",
+  "header": "400 5 192 NONE 1311 2269 660 2 3 0 0 81920",
+  "names": "0e61b6b2e02b7536e7820af4d3f35b65251c9b6eb1a8e7eab10483d483dd6722",
+  "shaped": "1147518e500cb1e0c4e2a41bad012b6e074a342ccb26aa89d3d8c78e9a9f73ee"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"inter\",\n    \"sha256\": \"29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"opsz\": 20.0,\n        \"wght\": 566.6666666666666\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Inter\nSource: https://github.com/googlefonts/inter\nSHA-256: 29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: opsz=20, wght=566.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Raised usWinAscent from 2269 to 2280 so tall glyphs are not clipped on Windows.\n7. Raised usWinDescent from 660 to 676 so tall glyphs are not clipped on Windows.\n8. Renamed from Inter to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "567 5 129 NONE 1367 2280 676 2 3 0 2 81920",
+  "names": "382d92294da8cadb5af168cfa01898f86aa9adca8b252d06234d70ba733b8649",
+  "shaped": "b6ef1791f463936d9644ab7064c70e54b14883ceb540b4b3d2801a445757ff47"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"inter\",\n    \"sha256\": \"29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"opsz\": 26.0,\n        \"wght\": 733.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Inter\nSource: https://github.com/googlefonts/inter\nSHA-256: 29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: opsz=26, wght=733.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Raised usWinAscent from 2269 to 2294 so tall glyphs are not clipped on Windows.\n7. Raised usWinDescent from 660 to 689 so tall glyphs are not clipped on Windows.\n8. Renamed from Inter to Quillmark bold italic, version 1.250.\n",
+  "header": "733 5 161 NONE 1381 2294 689 2 3 0 3 81920",
+  "names": "45167acd2a2efda891efa236a2fedf8b19eca8d1ddd26da058a0e99107cb8b50",
+  "shaped": "9c1eaa198c8e4d111d549c0e4d44d0da3ef915eb851204cb9a0c48c7b3069b68"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-serif\",\n    \"sha256\": \"351ced75f3851806aa6d846b669361521eb1925cfc530396df9c1a1b77061ddb\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"GRAD\": 0.0,\n        \"opsz\": 20.0,\n        \"wdth\": 100.0,\n        \"wght\": 400.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Serif\nSource: https://github.com/googlefonts/roboto-serif\nSHA-256: 351ced75f3851806aa6d846b669361521eb1925cfc530396df9c1a1b77061ddb\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Roboto Serif Project Authors (https://github.com/googlefonts/RobotoSerif)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: GRAD=0, opsz=20, wdth=100, wght=400\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Raised usWinAscent from 1048 to 1152 so tall glyphs are not clipped on Windows.\n5. Raised usWinDescent from 251 to 305 so tall glyphs are not clipped on Windows.\n6. Renamed from Roboto Serif to Quillmark Regular, version 1.250.\n",
+  "header": "400 5 192 NONE 609 1152 305 0 0 0 0 81920",
+  "names": "8ebc735c0adcdb01a005c10968cd6d58b6af714d86c65d4d39ab8d696de89c44",
+  "shaped": "2c26fca22b0ecf5f81fcf23a3933796f104e88831284e913fde1e4ff892ca4cd"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-serif\",\n    \"sha256\": \"351ced75f3851806aa6d846b669361521eb1925cfc530396df9c1a1b77061ddb\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"GRAD\": 33.33333333333333,\n        \"opsz\": 61.33333333333333,\n        \"wdth\": 116.66666666666666,\n        \"wght\": 566.6666666666666\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Serif\nSource: https://github.com/googlefonts/roboto-serif\nSHA-256: 351ced75f3851806aa6d846b669361521eb1925cfc530396df9c1a1b77061ddb\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Roboto Serif Project Authors (https://github.com/googlefonts/RobotoSerif)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: GRAD=33.3333, opsz=61.3333, wdth=116.667, wght=566.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Raised usWinAscent from 1048 to 1165 so tall glyphs are not clipped on Windows.\n7. Raised usWinDescent from 251 to 318 so tall glyphs are not clipped on Windows.\n8. Renamed from Roboto Serif to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "567 6 129 NONE 682 1165 318 0 0 0 2 81920",
+  "names": "9fc84387dadd11a31a646d16239996bb13aca9dfb5bfbef79ecb805aae186e61",
+  "shaped": "75829a8df1fd2f84a3ec0aa9ed2d23cddde01e08e90c5c1c7e294a93a0a76d64"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-serif\",\n    \"sha256\": \"351ced75f3851806aa6d846b669361521eb1925cfc530396df9c1a1b77061ddb\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"GRAD\": 66.66666666666666,\n        \"opsz\": 102.66666666666666,\n        \"wdth\": 133.33333333333331,\n        \"wght\": 733.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Serif\nSource: https://github.com/googlefonts/roboto-serif\nSHA-256: 351ced75f3851806aa6d846b669361521eb1925cfc530396df9c1a1b77061ddb\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Roboto Serif Project Authors (https://github.com/googlefonts/RobotoSerif)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: GRAD=66.6667, opsz=102.667, wdth=133.333, wght=733.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Raised usWinAscent from 1048 to 1178 so tall glyphs are not clipped on Windows.\n7. Raised usWinDescent from 251 to 331 so tall glyphs are not clipped on Windows.\n8. Renamed from Roboto Serif to Quillmark bold italic, version 1.250.\n",
+  "header": "733 7 161 NONE 734 1178 331 0 0 0 3 81920",
+  "names": "a2050ee4fe295e5a67e309b7012a831282670fec35081d5c7d7b11b6d08c2b98",
+  "shaped": "d235ac6928acac726d717ad9d309e5ffa15c0e5fec593e0ad37dc4892875005f"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"newsreader\",\n    \"sha256\": \"8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"opsz\": 18.0,\n        \"wght\": 400.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Newsreader\nSource: https://github.com/googlefonts/Newsreader\nSHA-256: 8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: opsz=18, wght=400\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Newsreader to Quillmark Regular, version 1.250.\n",
+  "header": "400 5 192 NONE 1087 2326 531 2 0 0 0 81920",
+  "names": "5fc96af6f6cc1e33a87dc8b3b9e928fb315fb6f82865d6e3d62baf1b189671ae",
+  "shaped": "5fbfdbdf4aef903a2564572feb58c484a44bb50de32087a5a7f8d3f3df1576cf"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"newsreader\",\n    \"sha256\": \"8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"opsz\": 36.0,\n        \"wght\": 533.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Newsreader\nSource: https://github.com/googlefonts/Newsreader\nSHA-256: 8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: opsz=36, wght=533.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Newsreader to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "533 5 129 NONE 1208 2326 531 2 0 0 2 81920",
+  "names": "55bad35eb86ba8bd101a7e5307aee44c2ab8305e363e7453839b39a632edb126",
+  "shaped": "f5acd7ed0225f8d648182de1737ce0afb961f6b3229234ad1011d27dee2c1739"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"newsreader\",\n    \"sha256\": \"8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"opsz\": 54.0,\n        \"wght\": 666.6666666666666\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Newsreader\nSource: https://github.com/googlefonts/Newsreader\nSHA-256: 8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: opsz=54, wght=666.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Newsreader to Quillmark bold italic, version 1.250.\n",
+  "header": "667 5 161 NONE 1276 2326 531 2 0 0 3 81920",
+  "names": "a0380ec3428065816d2815673072daece979bf01926982784161c05db85028fe",
+  "shaped": "855b7a08447b6e712a5471bb6f63a9bc5dbdbb0ce4e535214e8e7c3141f83c46"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"fraunces\",\n    \"sha256\": \"177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"SOFT\": 0.0,\n        \"WONK\": 1.0,\n        \"opsz\": 9.0,\n        \"wght\": 900.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Fraunces\nSource: https://github.com/undercasetype/Fraunces\nSHA-256: 177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: SOFT=0, WONK=1, opsz=9, wght=900\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Fraunces to Quillmark Regular, version 1.250.\n",
+  "header": "900 5 192 NONE 1265 2340 609 0 0 0 0 81920",
+  "names": "6dc3882d3c1a3052ec9d87756ad733cd8cbf5815fb9fcd65fd2c7b784f590432",
+  "shaped": "2d7e7d03629366b8d1d22910d1aae32bb5840658516cac726958c708ee657fae"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"fraunces\",\n    \"sha256\": \"177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"SOFT\": 33.33333333333333,\n        \"WONK\": 1.0,\n        \"opsz\": 54.0,\n        \"wght\": 900.0\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Fraunces\nSource: https://github.com/undercasetype/Fraunces\nSHA-256: 177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: SOFT=33.3333, WONK=1, opsz=54, wght=900\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Fraunces to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "900 5 129 NONE 1283 2340 609 0 0 0 2 81920",
+  "names": "ec296b886f2c2307ee2dc4540293844d41ac5737f51bd81b2481004b58a076e3",
+  "shaped": "39e0e7ce1f03485d09bd64a2eca1c8900f61ff922e9ccee4c2886bc27a20e86a"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"fraunces\",\n    \"sha256\": \"177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"SOFT\": 66.66666666666666,\n        \"WONK\": 1.0,\n        \"opsz\": 99.0,\n        \"wght\": 900.0\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Fraunces\nSource: https://github.com/undercasetype/Fraunces\nSHA-256: 177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: SOFT=66.6667, WONK=1, opsz=99, wght=900\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Fraunces to Quillmark bold italic, version 1.250.\n",
+  "header": "900 5 161 NONE 1179 2340 609 0 0 0 3 81920",
+  "names": "d803e5019d6e4ac1539bc34552849c097155cee957061a503dd2efe71bd59b59",
+  "shaped": "d40eee3a79db45c0057209a4b9e834ebda3220198f24e1a84836bd24aae392b4"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "LICENSE.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-slab\",\n    \"sha256\": \"786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 400.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Slab\nSource: https://github.com/googlefonts/robotoslab\nSHA-256: 786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16\nLicense: Apache-2.0\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2018 The Roboto Slab Project Authors (https://github.com/googlefonts/robotoslab)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=400\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Roboto Slab to Quillmark Regular, version 1.250.\n",
+  "header": "400 5 192 NONE 1240 2146 618 0 0 0 0 81920",
+  "names": "f655ba636fc1047fc03b265405162f72bef71272ab5e3bcb7d5990a0a8ccda2a",
+  "shaped": "f1ef188a821616a58bd5bfca78fb4689ecafb35fa48f44d2eea2244f6841010c"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "LICENSE.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-slab\",\n    \"sha256\": \"786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 566.6666666666666\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Slab\nSource: https://github.com/googlefonts/robotoslab\nSHA-256: 786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16\nLicense: Apache-2.0\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2018 The Roboto Slab Project Authors (https://github.com/googlefonts/robotoslab)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=566.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Roboto Slab to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "567 5 129 NONE 1318 2146 618 0 0 0 2 81920",
+  "names": "a46214e68bf72b84ca26f121baa1d4c20566dcacffa774cfe840973dda1c91c2",
+  "shaped": "225bac3ff0ef2eb5c7e11d9ac584645a42ffce0d27fe3742967c8125babf59bc"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "LICENSE.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"roboto-slab\",\n    \"sha256\": \"786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 733.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Roboto Slab\nSource: https://github.com/googlefonts/robotoslab\nSHA-256: 786ae192477447d33c6672c3055fba7cbfe45184c9a79e77a14f15716ca05b16\nLicense: Apache-2.0\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2018 The Roboto Slab Project Authors (https://github.com/googlefonts/robotoslab)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=733.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Roboto Slab to Quillmark bold italic, version 1.250.\n",
+  "header": "733 5 161 NONE 1327 2146 618 0 0 0 3 81920",
+  "names": "00274206786ad16add3f602f7689015862fadcec5e17b09a8734c7dba0f80cfd",
+  "shaped": "6d7583afe2d0cfee83de5e2d8c872df78297819fe32a77280d01bc88540dcd57"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"bitter\",\n    \"sha256\": \"ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 100.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Bitter\nSource: https://github.com/googlefonts/BitterPro\nSHA-256: ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)\nReserved Font Names: Bitter Pro\n\nChanges\n-------\n1. Set variable axes: wght=100\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Bitter to Quillmark Regular, version 1.250.\n",
+  "header": "100 5 192 NONE 590 1255 376 0 0 0 0 81920",
+  "names": "0094195d0620f218924d3884036dab525c8c04087d443b0f74e9f3299a7ebb4b",
+  "shaped": "6be405b52f40eeefc9176fbda94da350e780d454b052b5764231f0235bca42aa"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"bitter\",\n    \"sha256\": \"ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 366.66666666666663\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Bitter\nSource: https://github.com/googlefonts/BitterPro\nSHA-256: ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)\nReserved Font Names: Bitter Pro\n\nChanges\n-------\n1. Set variable axes: wght=366.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Bitter to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "367 5 129 NONE 626 1255 376 0 0 0 2 81920",
+  "names": "9850fad1807a5ca8a5cf9682514c082dcf68976c1be24e49ce0f12a221039caa",
+  "shaped": "6fa521b346e8ce87a386886f9a289fc948aad607fce8e9f7755ad93f40da9fdc"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"bitter\",\n    \"sha256\": \"ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 633.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Bitter\nSource: https://github.com/googlefonts/BitterPro\nSHA-256: ef2b9a711fb02f1e5823b34da1b7450e0fc76793b7d733a8b41006e24916d4a7\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2011 The Bitter Project Authors (https://github.com/solmatas/BitterPro)\nReserved Font Names: Bitter Pro\n\nChanges\n-------\n1. Set variable axes: wght=633.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Bitter to Quillmark bold italic, version 1.250.\n",
+  "header": "633 5 161 NONE 634 1255 376 0 0 0 3 81920",
+  "names": "b31d84dac5dbd860bf8d862d9f84681ef1debd5b4179793c46a9b961ff8fc328",
+  "shaped": "6986b7931b08dc19e5a0cbf8ff0294e5f1d2602a526e2807d767ab5f4d96f4c2"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"jetbrains-mono\",\n    \"sha256\": \"48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 400.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: JetBrains Mono\nSource: https://github.com/googlefonts/JetBrainsMono\nSHA-256: 48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=400\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from JetBrains Mono to Quillmark Regular, version 1.250.\n",
+  "header": "400 5 192 NONE 602 1020 300 2 9 1 0 81920",
+  "names": "77f1774ecc92fee75ed4641e5c5452fdb268a3772487cdc5510dd0a702993008",
+  "shaped": "442fbb5d49967f6caff1cc07aa468318980ed10ec88b1e69c5501843902e5034"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"jetbrains-mono\",\n    \"sha256\": \"48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 533.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: JetBrains Mono\nSource: https://github.com/googlefonts/JetBrainsMono\nSHA-256: 48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=533.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from JetBrains Mono to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "533 5 129 NONE 632 1020 300 2 9 1 2 81920",
+  "names": "87e6734b90438b43ded73cb53e3c484e6812a46ab03e46a383d266fb818128b8",
+  "shaped": "8781e70461c09bce5010882d93e1d16170567ca2518a4bc12f2bde0c814c30ca"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"jetbrains-mono\",\n    \"sha256\": \"48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 666.6666666666666\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: JetBrains Mono\nSource: https://github.com/googlefonts/JetBrainsMono\nSHA-256: 48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=666.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from JetBrains Mono to Quillmark bold italic, version 1.250.\n",
+  "header": "667 5 161 NONE 632 1020 300 2 9 1 3 81920",
+  "names": "b8bd476362376908234384d91005dbddbe06a3bd1b32a703070d2d8b31b6d7f3",
+  "shaped": "8781e70461c09bce5010882d93e1d16170567ca2518a4bc12f2bde0c814c30ca"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"recursive\",\n    \"sha256\": \"653221ca467f4732fe6856ac493f6c409e9f56a7674abe36b2364acc89796f7c\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"CASL\": 0.0,\n        \"CRSV\": 0.5,\n        \"MONO\": 0.0,\n        \"slnt\": 0.0,\n        \"wght\": 300.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Recursive\nSource: https://github.com/googlefonts/recursive\nSHA-256: 653221ca467f4732fe6856ac493f6c409e9f56a7674abe36b2364acc89796f7c\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2019 The Recursive Project Authors (github.com/arrowtype/recursive)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: CASL=0, CRSV=0.5, MONO=0, slnt=0, wght=300\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Raised usWinDescent from 271 to 330 so tall glyphs are not clipped on Windows.\n5. Renamed from Recursive to Quillmark Regular, version 1.250.\n",
+  "header": "300 5 192 NONE 627 1207 330 0 0 0 0 81920",
+  "names": "c29241c44153b8e8b0ef39dd831b2947a98eb1de52a6c8a75ef0d3957a713950",
+  "shaped": "7879d6a303e35ff54c30c6aeab3983b46d167a718127c511089fbefeb80b5de5"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"recursive\",\n    \"sha256\": \"653221ca467f4732fe6856ac493f6c409e9f56a7674abe36b2364acc89796f7c\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"CASL\": 0.3333333333333333,\n        \"CRSV\": 0.6666666666666666,\n        \"MONO\": 0.3333333333333333,\n        \"slnt\": -10.0,\n        \"wght\": 533.3333333333333\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Recursive\nSource: https://github.com/googlefonts/recursive\nSHA-256: 653221ca467f4732fe6856ac493f6c409e9f56a7674abe36b2364acc89796f7c\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2019 The Recursive Project Authors (github.com/arrowtype/recursive)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: CASL=0.333333, CRSV=0.666667, MONO=0.333333, slnt=-10, wght=533.333\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Raised usWinDescent from 271 to 379 so tall glyphs are not clipped on Windows.\n5. Renamed from Recursive to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "533 5 129 NONE 637 1207 379 0 0 0 2 81920",
+  "names": "2ef2a92f53b08d81b4b748f7140c3f3555342ffae5b2e1c3ca8e253e37622014",
+  "shaped": "8a803598c9ad265ff8c100e61bde109b5ca2cf99d8220f24ac96dfe2431eac12"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"recursive\",\n    \"sha256\": \"653221ca467f4732fe6856ac493f6c409e9f56a7674abe36b2364acc89796f7c\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"CASL\": 0.6666666666666666,\n        \"CRSV\": 0.8333333333333333,\n        \"MONO\": 0.6666666666666666,\n        \"slnt\": -10.0,\n        \"wght\": 766.6666666666666\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Recursive\nSource: https://github.com/googlefonts/recursive\nSHA-256: 653221ca467f4732fe6856ac493f6c409e9f56a7674abe36b2364acc89796f7c\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2019 The Recursive Project Authors (github.com/arrowtype/recursive)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: CASL=0.666667, CRSV=0.833333, MONO=0.666667, slnt=-10, wght=766.667\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Raised usWinDescent from 271 to 402 so tall glyphs are not clipped on Windows.\n5. Renamed from Recursive to Quillmark bold italic, version 1.250.\n",
+  "header": "767 5 161 NONE 648 1207 402 0 0 0 3 81920",
+  "names": "adc82c082f38b942193f8e56cd1a145c53137df4707d85a92563af3e7e1616a4",
+  "shaped": "4d69f70505260f1ac3cc468c58a661b95560c105e32f0a67a13ca2f1ce89b9f8"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"nunito\",\n    \"sha256\": \"bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 200.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Nunito\nSource: https://github.com/googlefonts/nunito\nSHA-256: bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=200\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Nunito to Quillmark Regular, version 1.250.\n",
+  "header": "200 5 192 NONE 566 1077 300 0 0 0 0 81920",
+  "names": "c286386996f0955a503df993c508e8b542651a97114fe28d7435c792d168094e",
+  "shaped": "2bac65f8adbf7105156a93ff1b7fc7e41ca43fc024c3bd4adf8aea843b7684e9"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"nunito\",\n    \"sha256\": \"bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 466.66666666666663\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Nunito\nSource: https://github.com/googlefonts/nunito\nSHA-256: bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=466.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Nunito to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "467 5 129 NONE 613 1077 300 0 0 0 2 81920",
+  "names": "984c44a20c3ecbaec3e55c4673362f4ed1e3d43bb586e1e9a9521606cfa44a4e",
+  "shaped": "6059fd550d420ee3b17d7d7c492688bd7c91372fd87d110219c5e8322899d9fd"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"nunito\",\n    \"sha256\": \"bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wght\": 733.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Nunito\nSource: https://github.com/googlefonts/nunito\nSHA-256: bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wght=733.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Nunito to Quillmark bold italic, version 1.250.\n",
+  "header": "733 5 161 NONE 631 1077 300 0 0 0 3 81920",
+  "names": "c5067ae01331d11b95b23926322e0e02067d430cf48d9cc5642642755f9b16bd",
+  "shaped": "dab217fb1f9fc7b060bd142b4d0278796785dbd84ab0041fe746eafeba4404e0"
+ },
+ {
+  "files": [
+   "Quillmark-Regular.ttf",
+   "Quillmark-Regular.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"fredoka\",\n    \"sha256\": \"2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wdth\": 100.0,\n        \"wght\": 300.0\n      }\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"Regular\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark Regular\n=============================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Fredoka\nSource: https://github.com/googlefonts/Fredoka-One\nSHA-256: 2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wdth=100, wght=300\n2. Converted to a static font. Axes not listed above stay at their default values.\n3. Merged overlapping outlines and removed hinting instructions.\n4. Renamed from Fredoka to Quillmark Regular, version 1.250.\n",
+  "header": "300 5 192 NONE 534 999 252 0 0 0 0 81920",
+  "names": "eb0497a3a59bfd09a3e5bffd9b0a04ed6c9fbbf8d57b3fd5b144a435e5aa4dd5",
+  "shaped": "5dfe2070e90ba20151277f3d9ea1e1d98b3949e53c836f6550704a42f9e931c9"
+ },
+ {
+  "files": [
+   "Quillmark-SemiBoldItalic.ttf",
+   "Quillmark-SemiBoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"fredoka\",\n    \"sha256\": \"2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wdth\": 108.33333333333333,\n        \"wght\": 433.3333333333333\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"SemiBoldItalic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark SemiBoldItalic\n====================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Fredoka\nSource: https://github.com/googlefonts/Fredoka-One\nSHA-256: 2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wdth=108.333, wght=433.333\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Fredoka to Quillmark SemiBoldItalic, version 1.250.\n",
+  "header": "433 6 129 NONE 623 999 252 0 0 0 2 81920",
+  "names": "3ec310497ef69c9e7f21757ace1b4609a5fcfafd5e7b61c9d64018208cde6f84",
+  "shaped": "d65b0f3e0ab752c443ce3f81169bd5345a3aa44fe37621a321ca4cd1ffc6787e"
+ },
+ {
+  "files": [
+   "Quillmark-BoldItalic.ttf",
+   "Quillmark-BoldItalic.woff2",
+   "OFL.txt",
+   "FONTLOG.txt",
+   "recipe.json"
+  ],
+  "recipe": "{\n  \"schema_version\": 1,\n  \"base\": {\n    \"id\": \"fredoka\",\n    \"sha256\": \"2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8\"\n  },\n  \"steps\": [\n    {\n      \"op\": \"set_axes\",\n      \"location\": {\n        \"wdth\": 116.66666666666666,\n        \"wght\": 566.6666666666666\n      }\n    },\n    {\n      \"op\": \"slant\",\n      \"degrees\": -10.0\n    },\n    {\n      \"op\": \"tracking\",\n      \"amount\": 30.0\n    }\n  ],\n  \"output\": {\n    \"family\": \"Quillmark\",\n    \"style\": \"bold italic\",\n    \"version\": \"1.250\"\n  }\n}\n",
+  "fontlog": "FONTLOG for Quillmark bold italic\n=================================\n\nThis is a modified version of the font below, made with FontRipper.\n\nBase font\n---------\nName: Fredoka\nSource: https://github.com/googlefonts/Fredoka-One\nSHA-256: 2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8\nLicense: OFL-1.1\nBasis for use: Bundled open-font catalog\nCopyright: Copyright 2016 The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)\nReserved Font Names: None found\n\nChanges\n-------\n1. Set variable axes: wdth=116.667, wght=566.667\n2. Slanted the letters 10 degrees to the right.\n3. Changed the space between letters by 30/1000 em.\n4. Converted to a static font. Axes not listed above stay at their default values.\n5. Merged overlapping outlines and removed hinting instructions.\n6. Renamed from Fredoka to Quillmark bold italic, version 1.250.\n",
+  "header": "567 6 161 NONE 688 999 252 0 0 0 3 81920",
+  "names": "8ade58f0e60cb93c9b14bf86014bf658c120dda1642d1b5da6a9fb9eee52d691",
+  "shaped": "289572c9c5ca5a287c1e87e9ab5845423e629024415ccefab2a630925f93c41e"
+ }
+]

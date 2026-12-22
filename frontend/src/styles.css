@@ -1,0 +1,948 @@
+/*
+ * The look comes from phototypesetting paste-up: white boards on a grey light table, solid black type,
+ * and guides in non-photo blue, the pencil color that cameras could not see. Blue always means the base font.
+ */
+:root {
+  --table: #dfe6e8;
+  --table-deep: #c9d3d6;
+  --board: #ffffff;
+  --ink: #000000;
+  --ink-soft: #46545a;
+  --non-photo: #8fd6f2;
+  --blue: #005f87;
+  --ruby: #a80f2b;
+
+  font-family: "Archivo Variable", sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: var(--table);
+}
+
+*,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd,
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h2 {
+  font-size: 1.0667rem;
+  font-weight: 650;
+  font-stretch: 88%;
+}
+
+h3,
+legend {
+  font-size: 0.9333rem;
+  font-weight: 550;
+  font-stretch: 88%;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: transparent;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: var(--board);
+}
+
+button:disabled {
+  border-color: transparent;
+  color: var(--ink-soft);
+  cursor: default;
+}
+
+.primary {
+  background: var(--ink);
+  color: var(--board);
+}
+
+.primary:hover:not(:disabled) {
+  border-color: var(--blue);
+  background: var(--blue);
+}
+
+.primary:disabled {
+  background: var(--table-deep);
+}
+
+.quiet {
+  padding: 0.1rem 0.25rem;
+  border: 0;
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.danger {
+  border-color: var(--ruby);
+  color: var(--ruby);
+}
+
+input[type="text"],
+input[type="search"],
+.field textarea {
+  min-width: 0;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--ink-soft);
+  border-radius: 2px;
+  background: var(--board);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--blue);
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--blue);
+}
+
+.note,
+.count {
+  color: var(--ink-soft);
+  font-size: 0.8667rem;
+}
+
+.count {
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.error {
+  color: var(--ruby);
+}
+
+.splash {
+  padding: 3rem;
+}
+
+/* Layout */
+
+.app {
+  display: grid;
+  grid-template: "top top top" auto "left center right" 1fr / 21rem minmax(0, 1fr) 19rem;
+  min-height: 100vh;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  grid-area: top;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.75rem;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--table-deep);
+  background: var(--table);
+}
+
+.top h1 {
+  font-size: 1.3333rem;
+  font-weight: 800;
+  font-stretch: 122%;
+  letter-spacing: -0.01em;
+}
+
+.project-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.project-name {
+  width: 14rem;
+}
+
+.provenance {
+  margin-left: auto;
+}
+
+.left {
+  grid-area: left;
+  padding: 1.25rem;
+}
+
+.right {
+  grid-area: right;
+  padding: 1.25rem;
+}
+
+.center {
+  grid-area: center;
+  padding: 1.25rem 0;
+}
+
+.panel {
+  margin-bottom: 2rem;
+}
+
+.panel-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+/* Preview board */
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  min-height: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.toolbar output {
+  min-width: 3.5em;
+  font-variant-numeric: tabular-nums;
+}
+
+.key {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8667rem;
+}
+
+.key li::before {
+  content: "";
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-right: 0.4em;
+  background: var(--swatch);
+  vertical-align: -0.05em;
+}
+
+/* The overlay is translucent blue over black type, so these match what the blend produces. */
+.key-base {
+  --swatch: color-mix(in srgb, #2fb4e6 62%, white);
+}
+
+.key-both {
+  --swatch: color-mix(in srgb, #2fb4e6 62%, black);
+}
+
+.key-yours {
+  --swatch: var(--ink);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  background: var(--board);
+  padding: 1.5rem 0;
+}
+
+.board-empty {
+  display: block;
+  min-height: 16rem;
+  padding: 1.5rem;
+}
+
+.guide-labels {
+  position: relative;
+  color: var(--blue);
+  font-size: 0.8rem;
+  font-stretch: 88%;
+  text-align: right;
+}
+
+.guide-labels span {
+  position: absolute;
+  right: 0.75rem;
+  transform: translateY(-50%);
+}
+
+.proof {
+  display: grid;
+}
+
+.proof-text {
+  grid-area: 1 / 1;
+  width: 100%;
+  margin: 0;
+  padding: 0 1.5rem 0 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--family);
+  font-size: var(--size);
+  font-synthesis: none;
+  font-optical-sizing: none;
+  font-variation-settings: var(--cut);
+  line-height: var(--line);
+  letter-spacing: normal;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  resize: none;
+  overflow: hidden;
+}
+
+.proof-text:focus-visible {
+  outline: none;
+}
+
+.board:has(textarea:focus-visible) {
+  outline: 2px solid var(--blue);
+}
+
+.proof-copy {
+  color: transparent;
+  pointer-events: none;
+}
+
+.comparing [data-letter] {
+  position: relative;
+}
+
+.comparing [data-letter]::before {
+  content: attr(data-letter);
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: rgb(47 180 230 / 62%);
+  font-family: var(--base-family);
+  font-variation-settings: var(--uncut);
+  line-height: normal;
+  pointer-events: none;
+}
+
+/* Glyph grid */
+
+.glyphs {
+  margin-top: 1.75rem;
+}
+
+.glyphs-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.glyphs-head input {
+  width: 15rem;
+  margin-left: auto;
+}
+
+.glyphs-body {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.glyph {
+  font-family: var(--family);
+  font-synthesis: none;
+  font-optical-sizing: none;
+  font-variation-settings: var(--cut);
+  line-height: normal;
+}
+
+.specimen {
+  position: sticky;
+  top: 5rem;
+  display: grid;
+  justify-items: center;
+  padding: 1rem 0.5rem;
+  background: var(--board);
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.specimen .glyph {
+  font-size: 7rem;
+}
+
+.groups h3 {
+  margin-bottom: 0.4rem;
+}
+
+.cells {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(3.5rem, 1fr));
+  gap: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.cell {
+  display: grid;
+  place-items: center;
+  height: 3.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--board);
+  font-size: 2rem;
+  /* Fonts here have up to 1,500 glyphs. Skipping the ones off screen keeps the sliders responsive. */
+  content-visibility: auto;
+  contain-intrinsic-size: 3.5rem 3.75rem;
+}
+
+.cell[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 2px var(--blue);
+}
+
+.cell:focus-visible {
+  outline-offset: -2px;
+}
+
+/* Controls */
+
+.sample {
+  font-size: 1.3333rem;
+  font-synthesis: none;
+  font-optical-sizing: none;
+  line-height: 1.5;
+}
+
+.current-base .sample {
+  font-size: 1.8667rem;
+}
+
+.base-group {
+  margin-bottom: 0.9rem;
+}
+
+.base-group legend {
+  color: var(--ink-soft);
+}
+
+.base-group label,
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.axis {
+  display: grid;
+  grid-template-columns: 1fr auto 4.25rem;
+  align-items: center;
+  gap: 0 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.axis .number {
+  grid-column: 3;
+  grid-row: 1;
+  padding: 0.1rem 0.35rem;
+  border-color: transparent;
+  background: transparent;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.axis .number:hover,
+.axis .number:focus {
+  border-color: var(--ink-soft);
+  background: var(--board);
+}
+
+.axis input[type="range"],
+.axis .note {
+  grid-column: 1 / -1;
+}
+
+.edits-heading {
+  margin-top: 0.5rem;
+}
+
+.edits-note {
+  margin: 0.15rem 0 0.9rem;
+}
+
+.board-error {
+  margin-bottom: 0.75rem;
+}
+
+details summary {
+  margin-bottom: 0.75rem;
+  color: var(--blue);
+  cursor: pointer;
+}
+
+input[type="range"] {
+  --thumb: 14px;
+  height: 1.5rem;
+  margin: 0;
+  background: transparent;
+  appearance: none;
+  cursor: pointer;
+}
+
+/*
+ * The track fills from the base font's value to the current one, so it shows how far the design has moved.
+ * A thumb's center travels the track width minus one thumb, so the marks need the same inset.
+ */
+.axis input[type="range"] {
+  width: 100%;
+  --travel: calc(100% - var(--thumb));
+  --left: calc(var(--thumb) / 2 + var(--travel) * var(--from));
+  --right: calc(var(--thumb) / 2 + var(--travel) * var(--to));
+  background:
+    linear-gradient(90deg, transparent 6px, var(--blue) 6px 8px, transparent 8px) var(--start) 50% / var(--thumb) 14px
+      no-repeat,
+    linear-gradient(90deg, transparent var(--left), var(--blue) var(--left) var(--right), transparent var(--right)) 50%
+      50% / 100% 4px no-repeat,
+    linear-gradient(var(--table-deep), var(--table-deep)) 50% 50% / 100% 4px no-repeat;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+}
+
+input[type="range"]::-moz-range-track {
+  height: 4px;
+}
+
+.toolbar input[type="range"] {
+  width: 11rem;
+  background: linear-gradient(var(--table-deep), var(--table-deep)) 50% 50% / 100% 4px no-repeat;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  width: var(--thumb);
+  height: var(--thumb);
+  margin-top: -5px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--ink);
+  appearance: none;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: var(--thumb);
+  height: var(--thumb);
+  border: 0;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.export {
+  width: 100%;
+  padding: 0.6rem;
+}
+
+.measurements {
+  width: 100%;
+  margin-top: 0.75rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.measurements :is(th, td) {
+  padding: 0.3rem 0 0.3rem 0.4rem;
+  text-align: right;
+  vertical-align: baseline;
+}
+
+.measurements th {
+  font-weight: 400;
+}
+
+.measurements thead th {
+  color: var(--ink-soft);
+  font-size: 0.8667rem;
+  font-stretch: 88%;
+}
+
+.measurements tbody tr {
+  border-top: 1px solid var(--table-deep);
+}
+
+.measurements tbody th {
+  padding-left: 0;
+  font-stretch: 94%;
+  text-align: left;
+}
+
+.measurements .of-base {
+  color: var(--blue);
+}
+
+.measurements .missing {
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.measurements .unsure {
+  color: var(--ruby);
+}
+
+/* Reference image */
+
+.reference-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
+  /* Mid-tone, so black or white artwork on a transparent background can both be seen. */
+  background: var(--table-deep);
+}
+
+.letter-box {
+  fill: transparent;
+  stroke: var(--box);
+  stroke-width: 1.5px;
+  vector-effect: non-scaling-stroke;
+}
+
+.letter-box.letter,
+.key-letter {
+  --box: #1b8a3f;
+  --swatch: var(--box);
+}
+
+.letter-box.joined,
+.key-joined {
+  --box: #d06a00;
+  --swatch: var(--box);
+}
+
+.letter-box.ignored,
+.key-ignored {
+  --box: var(--ruby);
+  --swatch: var(--box);
+}
+
+.letter-box.joined {
+  stroke-dasharray: 6 3;
+}
+
+.letter-box.ignored {
+  stroke-dasharray: 2 3;
+}
+
+.letter-box[role="button"] {
+  cursor: pointer;
+}
+
+.letter-box[aria-pressed="true"] {
+  fill: color-mix(in srgb, var(--box) 25%, transparent);
+  stroke-width: 3px;
+}
+
+.dialog .reference-image {
+  max-height: 50vh;
+  margin: 1rem 0 0.5rem;
+}
+
+.letter-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.letter-tools label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: auto;
+}
+
+.letter-tools input {
+  width: 6rem;
+}
+
+.warning {
+  margin-bottom: 0.5rem;
+  font-size: 0.8667rem;
+}
+
+.reference-image ~ button {
+  margin-top: 0.5rem;
+}
+
+.left form button,
+.left form [role="alert"] {
+  margin-top: 0.75rem;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.field input[type="file"] {
+  max-width: 100%;
+}
+
+.field:has(.visually-hidden) {
+  position: relative;
+  cursor: pointer;
+}
+
+.field:has(.visually-hidden:focus-visible) .file-choice {
+  outline: 2px solid var(--blue);
+}
+
+.file-choice {
+  overflow: hidden;
+  color: var(--blue);
+  text-decoration: underline;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.matches {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.matches li {
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--table-deep);
+}
+
+.match-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.matches details {
+  margin-top: 0.25rem;
+}
+
+.matches summary {
+  margin: 0;
+}
+
+.fit {
+  width: 100%;
+  margin-top: 0.75rem;
+}
+
+.panel [role="status"] + details {
+  margin-top: 0.5rem;
+}
+
+/* Dialogs */
+
+.dialog {
+  width: min(30rem, calc(100vw - 2rem));
+  padding: 1.25rem 1.5rem 1.5rem;
+  border: 0;
+  border-radius: 2px;
+  background: var(--table);
+  color: inherit;
+}
+
+.dialog-wide {
+  width: min(48rem, calc(100vw - 2rem));
+}
+
+.dialog::backdrop {
+  background: rgb(20 40 48 / 55%);
+}
+
+.dialog-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.dialog-head h2 {
+  font-size: 1.3333rem;
+}
+
+.export-status {
+  margin-top: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.dialog-foot {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+  margin-top: 1rem;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.dialog form .error,
+.dialog fieldset,
+.dialog form > .note {
+  margin-top: 1rem;
+}
+
+.dialog form .choice {
+  margin-top: 0.5rem;
+}
+
+.check-results {
+  max-height: 40vh;
+  margin-top: 1rem;
+  overflow-y: auto;
+}
+
+.check-results details {
+  margin-top: 0.5rem;
+}
+
+.findings li {
+  margin-top: 0.75rem;
+}
+
+.projects li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-top: 1px solid var(--table-deep);
+}
+
+.project {
+  display: grid;
+  flex: 1;
+  border: 0;
+  text-align: left;
+}
+
+.license {
+  max-height: 60vh;
+  margin: 1rem 0 0;
+  padding: 1rem;
+  background: var(--board);
+  font: inherit;
+  font-size: 0.8667rem;
+  white-space: pre-wrap;
+  overflow: auto;
+}
+
+@media (max-width: 70rem) {
+  .app {
+    grid-template: "top top" auto "center right" auto "center left" 1fr / minmax(0, 1fr) 21rem;
+  }
+
+  .center {
+    padding-left: 1.25rem;
+  }
+
+  .provenance {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 48rem) {
+  .app {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Lets the controls sit between the preview and the glyph grid, which can be many screens long. */
+  .center {
+    display: contents;
+  }
+
+  .center > * {
+    margin-inline: 1rem;
+  }
+
+  .toolbar {
+    margin-top: 1rem;
+  }
+
+  .right {
+    order: 1;
+  }
+
+  .left {
+    order: 2;
+  }
+
+  .glyphs {
+    order: 3;
+  }
+
+  .glyphs-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .specimen {
+    position: static;
+  }
+
+  .board {
+    grid-template-columns: 4.75rem minmax(0, 1fr);
+  }
+
+  .glyphs-head input {
+    width: 100%;
+  }
+}

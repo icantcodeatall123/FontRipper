@@ -1,0 +1,7 @@
+# Rust embeds text files in the app, so a checkout must not change their line endings.
+* text=auto eol=lf
+
+# License files must reach the export byte-for-byte, and font hashes are checked at load.
+*.ttf binary
+*.woff2 binary
+backend/fontripper/catalog/licenses/** -text

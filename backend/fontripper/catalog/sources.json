@@ -1,0 +1,20 @@
+{
+  "distribution": {
+    "repository": "https://github.com/google/fonts",
+    "commit": "ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9"
+  },
+  "fonts": [
+    {"id": "roboto-flex", "family": "Roboto Flex", "style_class": "sans", "directory": "ofl/robotoflex", "file": "RobotoFlex[GRAD,opsz,slnt,wdth,wght].ttf"},
+    {"id": "open-sans", "family": "Open Sans", "style_class": "sans", "directory": "ofl/opensans", "file": "OpenSans[wdth,wght].ttf"},
+    {"id": "inter", "family": "Inter", "style_class": "sans", "directory": "ofl/inter", "file": "Inter[opsz,wght].ttf"},
+    {"id": "roboto-serif", "family": "Roboto Serif", "style_class": "serif", "directory": "ofl/robotoserif", "file": "RobotoSerif[GRAD,opsz,wdth,wght].ttf"},
+    {"id": "newsreader", "family": "Newsreader", "style_class": "serif", "directory": "ofl/newsreader", "file": "Newsreader[opsz,wght].ttf"},
+    {"id": "fraunces", "family": "Fraunces", "style_class": "serif", "directory": "ofl/fraunces", "file": "Fraunces[SOFT,WONK,opsz,wght].ttf"},
+    {"id": "roboto-slab", "family": "Roboto Slab", "style_class": "slab", "directory": "apache/robotoslab", "file": "RobotoSlab[wght].ttf"},
+    {"id": "bitter", "family": "Bitter", "style_class": "slab", "directory": "ofl/bitter", "file": "Bitter[wght].ttf"},
+    {"id": "jetbrains-mono", "family": "JetBrains Mono", "style_class": "mono", "directory": "ofl/jetbrainsmono", "file": "JetBrainsMono[wght].ttf"},
+    {"id": "recursive", "family": "Recursive", "style_class": "mono", "directory": "ofl/recursive", "file": "Recursive[CASL,CRSV,MONO,slnt,wght].ttf", "measure_at": {"MONO": 1}},
+    {"id": "nunito", "family": "Nunito", "style_class": "rounded", "directory": "ofl/nunito", "file": "Nunito[wght].ttf"},
+    {"id": "fredoka", "family": "Fredoka", "style_class": "rounded", "directory": "ofl/fredoka", "file": "Fredoka[wdth,wght].ttf"}
+  ]
+}
