@@ -39,3 +39,9 @@ Windows desktop app that creates custom fonts by modifying approved base fonts. 
 - `frontend/scripts/licenses.mjs` writes the third-party license list on each build. If it cannot find a license text, the build fails.
 - `backend/` is the Python version. Keep it as the reference until the Rust version in `core/` matches it, and ask before removing it. `core/` embeds the bundled fonts, catalog, and license texts from it.
 - Outlines are merged with `linesweeper`.
+
+## Two-computer rules
+- Run `git pull` before you start work.
+- Work on a branch, not on `main`.
+- Commit and push the branch at the end of each session. Do not change the version number.
+- Merge to `main` and change the version number only when I ask for a release.
