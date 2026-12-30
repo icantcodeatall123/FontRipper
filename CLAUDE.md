@@ -23,7 +23,6 @@ Windows desktop app that creates custom fonts by modifying approved base fonts. 
 
 ## Workflow
 
-- Do not commit, push, or change version numbers unless asked.
 - Build in phases. Stop after each phase, run the tests, and report the results.
 
 ## Decisions
